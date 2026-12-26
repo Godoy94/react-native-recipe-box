@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Livro de Receitas",
+    "slug": "react-native-recipe-box",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.godoy94.recipebox"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#7C2D12",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.godoy94.recipebox"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "scheme": "recipebox",
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
